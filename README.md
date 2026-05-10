@@ -3,8 +3,7 @@
 - 개인 프로젝트 `NookBook` 앱 개발 중 🍃
    - 닌텐도 스위치 [모여봐요 동물의 숲](https://www.nintendo.com/kr/switch/acbaa/index.html?srsltid=AfmBOorliIz-cCqgEET8QgPdoQLQ30LoGjhfmVmoZJN-GqiSqlI3-up9) 플레이어를 위한 비공식 팬메이드 앱 입니다.
    - KMP + CMP 기반으로 Android/iOS 공통 UI와 비즈니스 로직을 구현하고, Firebase·GitHub Actions를 활용하고 있습니다.
-   - [Google Play](https://play.google.com/store/apps/details?id=org.jihye.acnhhb)
-   - [App Store](https://apps.apple.com/app/id6762105431)
+   - [Google Play](https://play.google.com/store/apps/details?id=org.jihye.acnhhb), [App Store](https://apps.apple.com/app/id6762105431)
 <!--
 **jihyeh/jihyeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
